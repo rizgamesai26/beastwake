@@ -12,6 +12,6 @@ It is free and you need no account. Your hero stays when you update or uninstall
 
 Windows may say "Windows protected your PC", because the publisher is new to it. Choose **More info**, then **Run anyway**.
 
-This page holds only the finished game. The makers of the art and sounds are named under "Credits and licences" in the game's menu, and the licences are in the folder "Legal" of the installed game.
+This page holds only the finished game. The makers of the art and sounds are named under "Credits and licences" in the game's menu, and the licenses are in the folder "Legal" of the installed game.
 
 Beastwake uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
