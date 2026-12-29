@@ -1,8 +1,8 @@
 # Beastwake
 
-A mage alone in a forest of wild beasts. A third-person fantasy game by Riz Games Ai 26: strike, throw mana bolts, fly, and grow stronger with every beast you beat. Alone, or with up to three friends in the same home network.
+A mage in a wide, wild land. A third-person fantasy game by Riz Games Ai 26: throw magic with both hands, fly, and grow stronger with every beast you beat. Travel through forest, marsh, canyon and highlands, hunt bosses, collect gear, and take on quests in the town. Alone, or with up to three friends in the same home network.
 
-This is an early version: one forest, one spell, one kind of beast. More is on the way.
+This is an early version, and it is updated often.
 
 **[Get it with the Riz Games launcher](https://github.com/rizgamesai26/riz-games/releases/latest/download/RizGames-Setup.exe)** (Windows 10 or 11, 64-bit, a graphics card with DirectX 12). The launcher installs Beastwake and keeps it up to date.
 
